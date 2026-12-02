@@ -16,17 +16,17 @@ I have been building a collection of threat actor profiles, detailing their TTPs
 
 ## Disclaimer
 
-This project is intended for research, education and authorised security testing only. I do not endorse or support any malicious actions using the information.
+This project is intended for research and education. I do not endorse or support any malicious actions using the information.
 
-Please note that correlating TTPs is never a 100% accurate reflection of real-world operations within threat groups. The only way to gain that level of intelligence with certainty would be directly from the threat actors themselves.
+Please note that correlating TTPs is never a 100% accurate reflection of real-world operations within threat groups. The only way to obtain that level of intelligence with certainty would be through direct access to the threat actors themselves, alongside continuous and regular updates.
 
 ---
 
-## Red Teaming Pains
+## Red Teaming Pains 
 
 One challenge in red teaming is avoiding stagnation. It is easy to fall into familiar playbooks and repeat these across multiple business sectors.
 
-Many red team exercises are not tailored closely enough to the client's sector. A financial services organisation operating in the US, for example, may face very different threat groups from a public sector body in Japan. Yet engagements can still rely on generic TTPs that do not reflect those realities.
+Many red team exercises are not tailored closely enough to the client's sector. A financial services organisation operating in the US, for example, may face very different threat groups from a public sector body in Japan. Yet engagements can still rely on generic TTPs that do not reflect those realities. 
 
 When emulation does not align with sector-specific threats, opportunities for meaningful testing can be missed.
 
