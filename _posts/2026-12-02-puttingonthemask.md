@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Putting On The Masks: Emulating Threat Actors"
-image: /assets/images/putting-on-the-masks.png
+image: /assets/images/Unmasking-the-Global-Cyber-Threat.png
 ---
 
 ![Putting On The Masks Header Image]({{ "/assets/images/Unmasking-the-Global-Cyber-Threat.png" | relative_url }})
