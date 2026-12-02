@@ -69,5 +69,3 @@ You can access the full collection through my Notion page:
 ## Thanks
 
 Thanks for reading! I hope you found the research interesting and informative.
-
----
