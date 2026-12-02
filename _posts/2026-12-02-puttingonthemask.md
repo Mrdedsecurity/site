@@ -10,7 +10,7 @@ image: /assets/images/Unmasking-the-Global-Cyber-Threat.png
 
 Threat actors are advanced and complicated. Their Tactics, Techniques and Procedures (TTPs) often differ between groups, each having its own modus operandi. For red teamers, studying threat actors offers more than just intelligence. It provides a way to emulate real adversary behaviour and bring realism into operations.
 
-I have been building a collection of threat actor profiles, detailing their TTPs across a range of backgrounds. This collection draws on a mixture of cybercrime forums, research and attribution from other researchers.
+I have been building a collection of threat actor profiles, detailing their TTPs across a range of backgrounds. This collection draws on a mixture of cybercrime forums, leaks from the threat groups, my own independent research and attribution from other researchers.
 
 ---
 
