@@ -48,9 +48,7 @@ The following groups are included in this research:
 
 * **Bassterlord:** The alias of Ivan Kondratiev (also spelled Kondratyev), a Russian national and high-profile cybercriminal. He is specifically known as an Initial Access Broker (IAB) and a key affiliate of several major ransomware gangs, most notably LockBit. leaked or posted publicly online. Bassterlord authored multiple "guides" volumes providing guidance for aspiring IABs on establishing infrastructure and gaining network access ahead of ransomware deployment. The guides were reportedly sold for approximately $10,000 before later being leaked publicly.
 
-* **BlackBasta:** A Russia-originating ransomware group that operated from approximately April 2022 to February 2025. It is assessed with high confidence to be an offshoot of the Conti ransomware group.
-
-  The group's primary motivation is financial gain. However, there is clear evidence of a strong inclination towards targeting specific nations, particularly the United States, while deliberately avoiding others. This selective targeting suggests the presence of an underlying political agenda.
+* **BlackBasta:** A Russia-originating ransomware group that operated from approximately April 2022 to February 2025. It is assessed with high confidence to be an offshoot of the Conti ransomware group. The group's primary motivation is financial gain. However, there is clear evidence of a strong inclination towards targeting specific nations, particularly the United States, while deliberately avoiding others. This selective targeting suggests the presence of an underlying political agenda.
 
 * **KillNet:** A pro-Russian hacktivist group involved in hacktivism and other hacking operations. The group gained notoriety during the first month of the Russia-Ukraine conflict, when it began a widespread, although relatively unsophisticated, campaign of distributed denial-of-service (DDoS) attacks, political rhetoric and misinformation.
 
